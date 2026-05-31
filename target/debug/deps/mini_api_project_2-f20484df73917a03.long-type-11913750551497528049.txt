@@ -1,0 +1,2 @@
+fn(axum::extract::Path<u32>, State<state::AppState>) -> impl Future<Output = std::option::Option<axum::Json<User>>> {handlers::get_user_by_id}
+fn(axum::extract::Path<u32>, State<state::AppState>) -> impl Future<Output = std::option::Option<axum::Json<User>>> {handlers::get_user_by_id}: Handler<_, _>
